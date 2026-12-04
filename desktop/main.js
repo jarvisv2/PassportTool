@@ -1,9 +1,8 @@
 const { app, BrowserWindow, shell } = require('electron');
 
-// Prevent blank white screen on some Windows GPU drivers
 app.disableHardwareAcceleration();
 
-const APP_URL = 'https://passporttool.jv7.workers.dev'
+const APP_URL = 'https://passporttool.jv7.workers.dev';
 
 function createWindow() {
   const win = new BrowserWindow({
